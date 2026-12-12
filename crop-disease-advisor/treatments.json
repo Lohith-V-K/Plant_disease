@@ -1,0 +1,92 @@
+{
+  "Pepper__bell___Bacterial_spot": {
+    "symptoms": "Small, water-soaked spots on leaves that turn dark brown to black with yellow halos; raised scab-like lesions on fruit.",
+    "organic": "Remove severely infected leaves; spray copper-based organic bactericide or Bacillus subtilis biofungicide.",
+    "chemical": "Apply fixed copper combined with mancozeb at 7-10 day intervals as a preventative bactericide.",
+    "prevention": "Use certified disease-free seed, avoid overhead watering, and rotate away from solanaceous crops for 2-3 years."
+  },
+  "Pepper__bell___healthy": {
+    "symptoms": "No visible spots, curling, or lesions; uniform green foliage.",
+    "organic": "No treatment needed. Maintain balanced compost and consistent soil moisture.",
+    "chemical": "None required.",
+    "prevention": "Space plants for good airflow, water at the base, and inspect leaves weekly."
+  },
+  "Potato___Early_blight": {
+    "symptoms": "Dark brown to black lesions with concentric rings ('target spots') on older lower leaves, often surrounded by a yellow halo.",
+    "organic": "Prune infected lower leaves; apply copper fungicide or neem oil early in the infection.",
+    "chemical": "Apply chlorothalonil, mancozeb, or azoxystrobin fungicides on a 7-10 day schedule.",
+    "prevention": "Practice 2-3 year crop rotation, mulch soil to reduce splash, and maintain adequate plant nutrition."
+  },
+  "Potato___Late_blight": {
+    "symptoms": "Water-soaked dark green to brown blotches with white fuzzy growth underneath.",
+    "organic": "Remove and destroy affected foliage immediately; apply copper fungicide preventatively.",
+    "chemical": "Use metalaxyl or cymoxanil-based fungicides during humid weather.",
+    "prevention": "Use certified disease-free seed tubers and avoid overhead irrigation."
+  },
+  "Potato___healthy": {
+    "symptoms": "No visible blotches, concentric rings, or wilting; healthy green canopy.",
+    "organic": "No treatment needed. Keep soil evenly moist and well-drained.",
+    "chemical": "None required.",
+    "prevention": "Hill soil around stems, use certified seed tubers, and monitor regularly during cool, wet weather."
+  },
+  "Tomato_Bacterial_spot": {
+    "symptoms": "Small, greasy, water-soaked leaf spots that turn dark brown/black and may drop out ('shot-hole'); raised scabby spots on fruit.",
+    "organic": "Remove infected lower leaves; apply copper soap or Bacillus-based biological sprays.",
+    "chemical": "Apply copper hydroxide mixed with mancozeb preventatively every 7-10 days.",
+    "prevention": "Use disease-free transplants, sanitize tools, avoid working with wet plants, and rotate crops."
+  },
+  "Tomato_Early_blight": {
+    "symptoms": "Dark brown concentric rings ('target spots') on older lower leaves.",
+    "organic": "Remove infected lower leaves; spray neem oil or copper-based organic fungicide.",
+    "chemical": "Apply chlorothalonil or mancozeb fungicide at 7-10 day intervals.",
+    "prevention": "Water at the base of the plant, mulch soil, and rotate crops every season."
+  },
+  "Tomato_Late_blight": {
+    "symptoms": "Irregular water-soaked gray-green to dark brown lesions on leaves and stems with white mold growth in humid conditions.",
+    "organic": "Remove and bag infected plants immediately; apply copper fungicide preventatively to nearby healthy plants.",
+    "chemical": "Apply targeted oomycete fungicides such as chlorothalonil, mancozeb, or mefenoxam/cymoxanil.",
+    "prevention": "Provide wide plant spacing for airflow, avoid overhead irrigation, and remove volunteer tomatoes and potatoes."
+  },
+  "Tomato_Leaf_Mold": {
+    "symptoms": "Pale green to yellow spots on upper leaf surfaces with velvety olive-green to grayish-purple mold on the undersides.",
+    "organic": "Prune lower leaves to improve ventilation; spray potassium bicarbonate or copper fungicide.",
+    "chemical": "Apply chlorothalonil or mancozeb at the first sign of disease, especially in greenhouses.",
+    "prevention": "Reduce humidity below 85%, increase greenhouse ventilation, and water at the soil line."
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "symptoms": "Numerous small, circular spots with dark brown borders and tan/gray centers containing tiny black specks (pycnidia) on older leaves.",
+    "organic": "Remove affected lower leaves; apply copper-based organic fungicide or sulfur spray.",
+    "chemical": "Apply chlorothalonil or mancozeb every 7-10 days starting when symptoms first appear.",
+    "prevention": "Mulch around plant bases, stake plants off the ground, and remove crop debris after harvest."
+  },
+  "Tomato_Spider_mites_Two_spotted_spider_mite": {
+    "symptoms": "Fine yellow or white stippling on upper leaf surfaces, bronzing, and delicate webbing on leaf undersides.",
+    "organic": "Spray strong water jets on leaf undersides; apply insecticidal soap, neem oil, or release predatory mites (Phytoseiulus persimilis).",
+    "chemical": "Use a targeted miticide such as abamectin or bifenazate; avoid broad-spectrum insecticides that kill beneficial predators.",
+    "prevention": "Keep plants well-watered to reduce drought stress, control dusty conditions, and inspect leaf undersides weekly."
+  },
+  "Tomato__Target_Spot": {
+    "symptoms": "Brown to dark lesions with faint concentric rings on leaves, stems, and fruit, often causing premature leaf drop.",
+    "organic": "Remove infected lower foliage; apply copper fungicide or Bacillus subtilis biofungicide.",
+    "chemical": "Apply chlorothalonil, mancozeb, or azoxystrobin on a 7-14 day preventative schedule.",
+    "prevention": "Improve air circulation via pruning and staking, avoid overhead watering, and rotate crops."
+  },
+  "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+    "symptoms": "Upward curling and cupping of young leaves, severe yellowing along leaf margins, stunted growth, and flower drop.",
+    "organic": "No cure once infected; remove and destroy infected plants to stop spread, and control whiteflies with neem oil or yellow sticky traps.",
+    "chemical": "No chemical cure for the virus; manage whitefly vectors using imidacloprid or pyrethroid/insecticidal sprays.",
+    "prevention": "Plant TYLCV-resistant tomato varieties, use reflective mulches or fine insect netting, and control whiteflies early."
+  },
+  "Tomato__Tomato_mosaic_virus": {
+    "symptoms": "Light and dark green mottled ('mosaic') patterns on leaves, fern-like leaf distortion, and uneven fruit ripening.",
+    "organic": "No cure; remove and destroy infected plants immediately and wash hands/tools thoroughly with soap or 10% milk/bleach solution.",
+    "chemical": "None effective against viral infections.",
+    "prevention": "Use virus-resistant varieties, certified seed, and disinfect tools and hands (especially after handling tobacco products)."
+  },
+  "Tomato_healthy": {
+    "symptoms": "No visible spots, yellowing, or blight lesions.",
+    "organic": "No treatment needed. Maintain regular compost and balanced watering.",
+    "chemical": "None required.",
+    "prevention": "Inspect leaves weekly and keep good airflow between plants."
+  }
+}

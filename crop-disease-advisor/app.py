@@ -2,7 +2,7 @@ import json
 import numpy as np
 import streamlit as st
 import tensorflow as tf
-from PIL import Image
+from PIL import Image, ImageOps
 
 st.set_page_config(page_title="Crop Leaf Disease Advisor", page_icon="🌿", layout="centered")
 
@@ -10,9 +10,9 @@ st.set_page_config(page_title="Crop Leaf Disease Advisor", page_icon="🌿", lay
 def load_assets():
     # Load model with compile=False since we only need inference
     model = tf.keras.models.load_model("custom_leaf_cnn.keras", compile=False)
-    with open("class_names.json", "r") as f:
+    with open("class_names.json", "r", encoding="utf-8") as f:
         class_names = json.load(f)
-    with open("treatments.json", "r") as f:
+    with open("treatments.json", "r", encoding="utf-8") as f:
         treatments = json.load(f)
     return model, class_names, treatments
 
@@ -28,7 +28,7 @@ if uploaded_file is not None:
     st.image(image, caption="Uploaded Leaf", width="stretch")
 
     # Preprocess to match custom CNN input size (128x128)
-    img_resized = image.resize((128, 128))
+    img_resized = ImageOps.fit(image, (128, 128), Image.Resampling.LANCZOS)
     img_array = np.array(img_resized, dtype=np.float32)
     img_batch = np.expand_dims(img_array, axis=0)
 

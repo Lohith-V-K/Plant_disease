@@ -1,92 +1,338 @@
 {
-  "Pepper__bell___Bacterial_spot": {
-    "symptoms": "Small, water-soaked spots on leaves that turn dark brown to black with yellow halos; raised scab-like lesions on fruit.",
-    "organic": "Remove severely infected leaves; spray copper-based organic bactericide or Bacillus subtilis biofungicide.",
-    "chemical": "Apply fixed copper combined with mancozeb at 7-10 day intervals as a preventative bactericide.",
-    "prevention": "Use certified disease-free seed, avoid overhead watering, and rotate away from solanaceous crops for 2-3 years."
-  },
-  "Pepper__bell___healthy": {
-    "symptoms": "No visible spots, curling, or lesions; uniform green foliage.",
-    "organic": "No treatment needed. Maintain balanced compost and consistent soil moisture.",
-    "chemical": "None required.",
-    "prevention": "Space plants for good airflow, water at the base, and inspect leaves weekly."
-  },
-  "Potato___Early_blight": {
-    "symptoms": "Dark brown to black lesions with concentric rings ('target spots') on older lower leaves, often surrounded by a yellow halo.",
-    "organic": "Prune infected lower leaves; apply copper fungicide or neem oil early in the infection.",
-    "chemical": "Apply chlorothalonil, mancozeb, or azoxystrobin fungicides on a 7-10 day schedule.",
-    "prevention": "Practice 2-3 year crop rotation, mulch soil to reduce splash, and maintain adequate plant nutrition."
-  },
-  "Potato___Late_blight": {
-    "symptoms": "Water-soaked dark green to brown blotches with white fuzzy growth underneath.",
-    "organic": "Remove and destroy affected foliage immediately; apply copper fungicide preventatively.",
-    "chemical": "Use metalaxyl or cymoxanil-based fungicides during humid weather.",
-    "prevention": "Use certified disease-free seed tubers and avoid overhead irrigation."
-  },
-  "Potato___healthy": {
-    "symptoms": "No visible blotches, concentric rings, or wilting; healthy green canopy.",
-    "organic": "No treatment needed. Keep soil evenly moist and well-drained.",
-    "chemical": "None required.",
-    "prevention": "Hill soil around stems, use certified seed tubers, and monitor regularly during cool, wet weather."
-  },
-  "Tomato_Bacterial_spot": {
-    "symptoms": "Small, greasy, water-soaked leaf spots that turn dark brown/black and may drop out ('shot-hole'); raised scabby spots on fruit.",
-    "organic": "Remove infected lower leaves; apply copper soap or Bacillus-based biological sprays.",
-    "chemical": "Apply copper hydroxide mixed with mancozeb preventatively every 7-10 days.",
-    "prevention": "Use disease-free transplants, sanitize tools, avoid working with wet plants, and rotate crops."
-  },
-  "Tomato_Early_blight": {
-    "symptoms": "Dark brown concentric rings ('target spots') on older lower leaves.",
-    "organic": "Remove infected lower leaves; spray neem oil or copper-based organic fungicide.",
-    "chemical": "Apply chlorothalonil or mancozeb fungicide at 7-10 day intervals.",
-    "prevention": "Water at the base of the plant, mulch soil, and rotate crops every season."
-  },
-  "Tomato_Late_blight": {
-    "symptoms": "Irregular water-soaked gray-green to dark brown lesions on leaves and stems with white mold growth in humid conditions.",
-    "organic": "Remove and bag infected plants immediately; apply copper fungicide preventatively to nearby healthy plants.",
-    "chemical": "Apply targeted oomycete fungicides such as chlorothalonil, mancozeb, or mefenoxam/cymoxanil.",
-    "prevention": "Provide wide plant spacing for airflow, avoid overhead irrigation, and remove volunteer tomatoes and potatoes."
-  },
-  "Tomato_Leaf_Mold": {
-    "symptoms": "Pale green to yellow spots on upper leaf surfaces with velvety olive-green to grayish-purple mold on the undersides.",
-    "organic": "Prune lower leaves to improve ventilation; spray potassium bicarbonate or copper fungicide.",
-    "chemical": "Apply chlorothalonil or mancozeb at the first sign of disease, especially in greenhouses.",
-    "prevention": "Reduce humidity below 85%, increase greenhouse ventilation, and water at the soil line."
-  },
-  "Tomato_Septoria_leaf_spot": {
-    "symptoms": "Numerous small, circular spots with dark brown borders and tan/gray centers containing tiny black specks (pycnidia) on older leaves.",
-    "organic": "Remove affected lower leaves; apply copper-based organic fungicide or sulfur spray.",
-    "chemical": "Apply chlorothalonil or mancozeb every 7-10 days starting when symptoms first appear.",
-    "prevention": "Mulch around plant bases, stake plants off the ground, and remove crop debris after harvest."
-  },
-  "Tomato_Spider_mites_Two_spotted_spider_mite": {
-    "symptoms": "Fine yellow or white stippling on upper leaf surfaces, bronzing, and delicate webbing on leaf undersides.",
-    "organic": "Spray strong water jets on leaf undersides; apply insecticidal soap, neem oil, or release predatory mites (Phytoseiulus persimilis).",
-    "chemical": "Use a targeted miticide such as abamectin or bifenazate; avoid broad-spectrum insecticides that kill beneficial predators.",
-    "prevention": "Keep plants well-watered to reduce drought stress, control dusty conditions, and inspect leaf undersides weekly."
-  },
-  "Tomato__Target_Spot": {
-    "symptoms": "Brown to dark lesions with faint concentric rings on leaves, stems, and fruit, often causing premature leaf drop.",
-    "organic": "Remove infected lower foliage; apply copper fungicide or Bacillus subtilis biofungicide.",
-    "chemical": "Apply chlorothalonil, mancozeb, or azoxystrobin on a 7-14 day preventative schedule.",
-    "prevention": "Improve air circulation via pruning and staking, avoid overhead watering, and rotate crops."
-  },
-  "Tomato__Tomato_YellowLeaf__Curl_Virus": {
-    "symptoms": "Upward curling and cupping of young leaves, severe yellowing along leaf margins, stunted growth, and flower drop.",
-    "organic": "No cure once infected; remove and destroy infected plants to stop spread, and control whiteflies with neem oil or yellow sticky traps.",
-    "chemical": "No chemical cure for the virus; manage whitefly vectors using imidacloprid or pyrethroid/insecticidal sprays.",
-    "prevention": "Plant TYLCV-resistant tomato varieties, use reflective mulches or fine insect netting, and control whiteflies early."
-  },
-  "Tomato__Tomato_mosaic_virus": {
-    "symptoms": "Light and dark green mottled ('mosaic') patterns on leaves, fern-like leaf distortion, and uneven fruit ripening.",
-    "organic": "No cure; remove and destroy infected plants immediately and wash hands/tools thoroughly with soap or 10% milk/bleach solution.",
-    "chemical": "None effective against viral infections.",
-    "prevention": "Use virus-resistant varieties, certified seed, and disinfect tools and hands (especially after handling tobacco products)."
-  },
-  "Tomato_healthy": {
-    "symptoms": "No visible spots, yellowing, or blight lesions.",
-    "organic": "No treatment needed. Maintain regular compost and balanced watering.",
-    "chemical": "None required.",
-    "prevention": "Inspect leaves weekly and keep good airflow between plants."
-  }
+    "Apple Apple scab": {
+        "symptoms": "Olive-green to dark brown velvety spots on leaves and fruit; severely affected leaves yellow and drop early.",
+        "organic": "Apply sulfur, neem oil, or potassium bicarbonate sprays at bud break and after rain.",
+        "chemical": "Spray captan, mancozeb, or myclobutanil fungicide on a 7–10 day schedule during wet spring weather.",
+        "prevention": "Rake and destroy fallen leaves in autumn, prune for airflow, and plant scab-resistant apple varieties."
+    },
+    "Apple Black rot": {
+        "symptoms": "Purple flecks on leaves that enlarge into circular brown 'frogeye' spots; dark sunken rot on fruit and branch cankers.",
+        "organic": "Prune out dead wood and mummified fruit; apply copper-based organic fungicide during early growth.",
+        "chemical": "Apply captan or thiophanate-methyl fungicide from pink bud stage through summer.",
+        "prevention": "Remove dead branches, mummies, and cankers; sanitize pruning shears between cuts."
+    },
+    "Apple Cedar apple rust": {
+        "symptoms": "Bright yellow-orange spots on the upper leaf surface with tiny hair-like spore tubes underneath.",
+        "organic": "Apply wettable sulfur or copper fungicide when flower buds open and repeat every 7–10 days.",
+        "chemical": "Use myclobutanil or propiconazole fungicide at pink bud and petal fall stages.",
+        "prevention": "Remove nearby eastern red cedar or juniper trees if possible, and choose rust-resistant apple cultivars."
+    },
+    "Apple healthy": {
+        "symptoms": "No visible spots, rust, or fungal lesions; foliage appears uniformly green and vigorous.",
+        "organic": "No treatment needed. Maintain balanced compost mulching and regular watering.",
+        "chemical": "None required.",
+        "prevention": "Prune annually for good air circulation and inspect leaves weekly during spring and summer."
+    },
+    "Bacterial leaf blight in rice leaf": {
+        "symptoms": "Water-soaked yellow-to-white stripes starting from leaf tips and margins, turning dry and grayish.",
+        "organic": "Drain standing water temporarily and apply Pseudomonas fluorescens biocontrol spray.",
+        "chemical": "Spray copper oxychloride or streptocycline (where locally permitted) at early symptom onset.",
+        "prevention": "Use resistant rice varieties, avoid excess nitrogen fertilizer, and keep field bunds weed-free."
+    },
+    "Blight in corn Leaf": {
+        "symptoms": "Long, cigar-shaped gray-green to tan lesions on lower leaves that spread upward.",
+        "organic": "Remove heavily infected lower leaves; apply neem oil or copper fungicide preventatively.",
+        "chemical": "Apply azoxystrobin, propiconazole, or mancozeb fungicide at tasseling if disease pressure is high.",
+        "prevention": "Rotate corn with non-host crops (like soybeans) and plow under infected crop residue after harvest."
+    },
+    "Blueberry healthy": {
+        "symptoms": "Clean, vibrant green leaves with no scorching, spots, or fungal growth.",
+        "organic": "No treatment needed. Maintain acidic soil (pH 4.5–5.5) with pine bark mulch.",
+        "chemical": "None required.",
+        "prevention": "Water at the root zone and prune old canes yearly to keep bushes open and dry."
+    },
+    "Brown spot in rice leaf": {
+        "symptoms": "Small, oval, dark brown spots with yellow halos scattered across leaves, sometimes coalescing.",
+        "organic": "Apply Trichoderma or Pseudomonas biocontrol sprays and enrich soil with organic potassium.",
+        "chemical": "Spray mancozeb, propiconazole, or azoxystrobin fungicide at boot and heading stages.",
+        "prevention": "Use certified disease-free seeds, treat seeds before sowing, and correct potassium/silicon soil deficiencies."
+    },
+    "Cercospora leaf spot": {
+        "symptoms": "Small circular spots with tan-to-gray centers and dark brown or reddish-purple borders.",
+        "organic": "Remove affected leaves and apply copper fungicide or neem oil every 7–10 days.",
+        "chemical": "Apply chlorothalonil, mancozeb, or azoxystrobin fungicide at early onset.",
+        "prevention": "Avoid overhead watering, space plants for airflow, and rotate crops every 2–3 years."
+    },
+    "Cherry (including sour) Powdery mildew": {
+        "symptoms": "White, powdery fungal coating on young leaves and shoots, causing leaf curling and stunted growth.",
+        "organic": "Spray potassium bicarbonate, wettable sulfur, or diluted neem oil on both leaf surfaces.",
+        "chemical": "Apply myclobutanil, trifloxystrobin, or tebuconazole fungicide at shuck split.",
+        "prevention": "Prune dense canopies for sunlight penetration and avoid excessive nitrogen fertilization."
+    },
+    "Cherry (including_sour) healthy": {
+        "symptoms": "Healthy, glossy green leaves free of powdery coating or spots.",
+        "organic": "No treatment needed. Continue balanced organic fertilization and drip irrigation.",
+        "chemical": "None required.",
+        "prevention": "Maintain open canopy pruning and clear fallen debris at the end of the season."
+    },
+    "Common Rust in corn Leaf": {
+        "symptoms": "Small, elongated cinnamon-brown powdery pustules scattered on both upper and lower leaf surfaces.",
+        "organic": "Apply sulfur-based organic fungicide early if infection is severe in sweet corn.",
+        "chemical": "Spray azoxystrobin, pyraclostrobin, or propiconazole fungicide if pustules appear before silking.",
+        "prevention": "Plant rust-resistant corn hybrids and sow early to avoid peak spore arrival."
+    },
+    "Corn (maize) healthy": {
+        "symptoms": "Strong green leaves with no rust pustules, gray lesions, or blight streaks.",
+        "organic": "No treatment needed. Maintain steady soil moisture and balanced compost nutrition.",
+        "chemical": "None required.",
+        "prevention": "Practice annual crop rotation and scout fields weekly during warm, humid weather."
+    },
+    "Garlic": {
+        "symptoms": "Identified as a garlic plant sample (no specific disease class flagged).",
+        "organic": "Inspect bulb and leaves for rust or white rot; apply compost tea or neem oil if pests appear.",
+        "chemical": "None required unless specific fungal spots or thrips are confirmed.",
+        "prevention": "Plant certified disease-free cloves in well-drained soil and rotate away from alliums for 3 years."
+    },
+    "Grape Black rot": {
+        "symptoms": "Tan circular leaf spots with dark borders and tiny black dots; berries shrivel into hard black mummies.",
+        "organic": "Remove mummified berries and infected leaves; spray copper or sulfur fungicide early in the season.",
+        "chemical": "Apply mancozeb, captan, or myclobutanil from early shoot growth until berries begin to color.",
+        "prevention": "Prune vines for maximum airflow and remove all mummified fruit during winter dormancy."
+    },
+    "Grape Esca Black Measles": {
+        "symptoms": "Yellow-to-reddish 'tiger-stripe' discoloration between leaf veins and dark spotting on berries.",
+        "organic": "Prune out dead/infected wood during dry weather and seal large pruning wounds with natural paste.",
+        "chemical": "No curative chemical exists; protect fresh pruning wounds with approved fungicidal wound sealants.",
+        "prevention": "Avoid pruning during wet weather, disinfect pruning tools, and remove severely declining vines."
+    },
+    "Grape Leaf blight Isariopsis Leaf Spot": {
+        "symptoms": "Irregular dark brown to black spots on older leaves that merge, causing premature leaf drop.",
+        "organic": "Remove infected lower leaves and spray Bordeaux mixture or copper-based organic fungicide.",
+        "chemical": "Apply mancozeb or chlorothalonil fungicide at 10–14 day intervals during humid weather.",
+        "prevention": "Improve trellis airflow, avoid overhead irrigation, and clear fallen leaves after harvest."
+    },
+    "Grape healthy": {
+        "symptoms": "Vibrant green foliage with no tiger-striping, spots, or mildew.",
+        "organic": "No treatment needed. Maintain balanced soil drainage and canopy management.",
+        "chemical": "None required.",
+        "prevention": "Prune vines annually and scout regularly after warm rains."
+    },
+    "Gray Leaf Spot in corn Leaf": {
+        "symptoms": "Rectangular, narrow gray-to-tan lesions bounded strictly by parallel leaf veins.",
+        "organic": "Remove heavily infected lower leaves in small plots; apply copper-based organic sprays preventatively.",
+        "chemical": "Apply strobilurin (azoxystrobin) or triazole (propiconazole) fungicides at tasseling.",
+        "prevention": "Rotate out of corn for at least 1–2 years, till under infected residue, and plant resistant hybrids."
+    },
+    "Leaf smut in rice leaf": {
+        "symptoms": "Small, slightly raised, angular black spots scattered on both sides of rice leaves.",
+        "organic": "Apply neem cake to soil and use Trichoderma-treated seeds for the next crop.",
+        "chemical": "Usually minor; if severe, apply copper oxychloride or propiconazole fungicide.",
+        "prevention": "Avoid excessive nitrogen, keep fields clean of weeds, and plant resistant rice cultivars."
+    },
+    "Orange Haunglongbing Citrus greening": {
+        "symptoms": "Asymmetrical blotchy yellow mottling on leaves, stunted shoots, and bitter, lopsided green fruit.",
+        "organic": "Control Asian citrus psyllid vectors using horticultural oil or neem oil; remove infected trees to protect others.",
+        "chemical": "No cure exists for infected trees; use targeted systemic insecticides (e.g., imidacloprid) to control psyllid vectors.",
+        "prevention": "Plant certified disease-free nursery stock and monitor regularly for citrus psyllids."
+    },
+    "Peach healthy": {
+        "symptoms": "Smooth, healthy green leaves without spots, curl, or shot-hole damage.",
+        "organic": "No treatment needed. Keep tree base mulched and well-watered.",
+        "chemical": "None required.",
+        "prevention": "Apply dormant copper spray in late winter and prune for an open-center canopy."
+    },
+    "Pepper bell Bacterial spot": {
+        "symptoms": "Small, water-soaked dark brown to black spots on leaves that turn papery and cause leaf drop.",
+        "organic": "Remove infected leaves and spray copper hydroxide or Bacillus subtilis biofungicide.",
+        "chemical": "Apply fixed copper mixed with mancozeb at 7-day intervals during warm, wet weather.",
+        "prevention": "Use disease-free seeds, avoid working in wet fields, and rotate away from peppers and tomatoes."
+    },
+    "Pepper bell healthy": {
+        "symptoms": "Glossy, firm green leaves with no water-soaked lesions or yellowing.",
+        "organic": "No treatment needed. Maintain consistent watering and organic mulch.",
+        "chemical": "None required.",
+        "prevention": "Water at the soil line and keep weeds controlled around plants."
+    },
+    "Potato Early blight": {
+        "symptoms": "Dark brown spots with concentric 'target-board' rings starting on older lower leaves.",
+        "organic": "Remove infected lower foliage; spray neem oil, copper fungicide, or Bacillus subtilis.",
+        "chemical": "Apply chlorothalonil, mancozeb, or azoxystrobin fungicide every 7–10 days.",
+        "prevention": "Rotate crops every 2–3 years, mulch soil, and avoid overhead irrigation."
+    },
+    "Potato Late blight": {
+        "symptoms": "Large, water-soaked dark green to brown blotches with white fuzzy mold on leaf undersides in humid weather.",
+        "organic": "Destroy infected foliage immediately; apply copper-based fungicide preventatively before rain.",
+        "chemical": "Apply metalaxyl, cymoxanil, or mandipropamid fungicides promptly during cool, wet conditions.",
+        "prevention": "Plant certified blight-free seed tubers, hill soil well, and destroy volunteer potato plants."
+    },
+    "Potato healthy": {
+        "symptoms": "Full, green, upright foliage with no blight blotches or target spots.",
+        "organic": "No treatment needed. Maintain hilled soil and steady moisture.",
+        "chemical": "None required.",
+        "prevention": "Use certified seed tubers and rotate potatoes with non-solanaceous crops."
+    },
+    "Raspberry healthy": {
+        "symptoms": "Healthy green compound leaves with no cane blight, rust, or leaf spots.",
+        "organic": "No treatment needed. Mulch with compost and water at the base.",
+        "chemical": "None required.",
+        "prevention": "Prune out spent floricanes after harvest to maintain strong airflow."
+    },
+    "Sogatella rice": {
+        "symptoms": "White-backed planthopper feeding causes yellowing, stunted growth, and dried 'hopperburn' patches.",
+        "organic": "Drain field water for 3–4 days, encourage natural predators (spiders/mirid bugs), and spray neem oil.",
+        "chemical": "Apply buprofezin, dinotefuran, or pymetrozine insecticides if pest threshold is exceeded.",
+        "prevention": "Avoid overuse of nitrogen fertilizer, use resistant rice varieties, and avoid early broad-spectrum sprays."
+    },
+    "Soybean healthy": {
+        "symptoms": "Uniformly green trifoliate leaves free of rust, mildew, or bacterial pustules.",
+        "organic": "No treatment needed. Maintain healthy soil inoculation and drainage.",
+        "chemical": "None required.",
+        "prevention": "Rotate with corn or small grains and scout regularly during pod fill."
+    },
+    "Strawberry Leaf scorch": {
+        "symptoms": "Numerous irregular dark purple-to-reddish spots that merge, giving leaves a dry, scorched appearance.",
+        "organic": "Remove heavily infected leaves after harvest and apply copper or sulfur-based organic sprays.",
+        "chemical": "Apply captan, myclobutanil, or azoxystrobin fungicide during wet spring periods.",
+        "prevention": "Plant resistant strawberry cultivars, use drip irrigation, and renovate beds after harvest."
+    },
+    "Strawberry healthy": {
+        "symptoms": "Bright green, clean leaves with no purple spotting or scorched edges.",
+        "organic": "No treatment needed. Keep straw mulch dry and clean around crowns.",
+        "chemical": "None required.",
+        "prevention": "Space plants well and water early in the morning at the root zone."
+    },
+    "Tomato Bacterial spot": {
+        "symptoms": "Small, dark, water-soaked greasy spots on leaves and raised scabby spots on fruit.",
+        "organic": "Prune infected leaves and spray copper soap or Bacillus-based biofungicide.",
+        "chemical": "Apply fixed copper combined with mancozeb at 7-day intervals during rainy spells.",
+        "prevention": "Use hot-water-treated or certified seeds, avoid overhead watering, and sanitize stakes."
+    },
+    "Tomato Early blight": {
+        "symptoms": "Dark brown concentric rings ('target spots') with yellow halos on older lower leaves.",
+        "organic": "Remove affected lower leaves and spray neem oil or copper fungicide weekly.",
+        "chemical": "Apply chlorothalonil or mancozeb fungicide at 7–10 day intervals.",
+        "prevention": "Mulch soil to stop spore splash, stake plants for airflow, and rotate crops."
+    },
+    "Tomato Late blight": {
+        "symptoms": "Rapidly expanding dark gray-green water-soaked patches on leaves and stems with white mold underneath.",
+        "organic": "Remove and bag infected plants immediately; apply copper fungicide preventatively.",
+        "chemical": "Use chlorothalonil, cymoxanil, or mandipropamid fungicides during cool, wet weather.",
+        "prevention": "Plant blight-resistant varieties, avoid wetting foliage, and keep plants well-spaced."
+    },
+    "Tomato Leaf Mold": {
+        "symptoms": "Pale green-to-yellow patches on the upper leaf surface with olive-green velvety mold underneath.",
+        "organic": "Increase ventilation, remove infected lower leaves, and spray copper or potassium bicarbonate.",
+        "chemical": "Apply chlorothalonil, mancozeb, or difenoconazole fungicide if humidity stays high.",
+        "prevention": "Keep greenhouse humidity below 85%, prune suckers for airflow, and water at the base."
+    },
+    "Tomato Septoria leaf spot": {
+        "symptoms": "Many small circular spots with dark brown margins and tan/gray centers containing tiny black specks.",
+        "organic": "Strip infected lower leaves and apply copper fungicide or neem oil every 7–10 days.",
+        "chemical": "Apply chlorothalonil or mancozeb fungicide starting when first lower spots appear.",
+        "prevention": "Mulch around the base, avoid overhead watering, and clear all tomato debris after harvest."
+    },
+    "Tomato Spider mites Two spotted spider mite": {
+        "symptoms": "Fine yellow stippling/speckling on leaves, bronze discoloration, and fine webbing on undersides.",
+        "organic": "Blast undersides of leaves with water; spray insecticidal soap, neem oil, or release predatory mites.",
+        "chemical": "Apply abamectin, spiromesifen, or bifenazate miticide targeting leaf undersides.",
+        "prevention": "Keep plants well-watered (mites thrive in hot, dusty, drought-stressed conditions)."
+    },
+    "Tomato Target Spot": {
+        "symptoms": "Small brown necrotic lesions with faint concentric rings and yellow margins on leaves and stems.",
+        "organic": "Prune dense foliage for airflow and spray copper-based organic fungicide.",
+        "chemical": "Apply azoxystrobin, chlorothalonil, or boscalid fungicide on a preventive schedule.",
+        "prevention": "Avoid overhead irrigation, stake plants high, and rotate out of solanaceous crops."
+    },
+    "Tomato Tomato mosaic virus": {
+        "symptoms": "Light and dark green mottled/mosaic patterns on leaves, leaf curling, and stunted plant growth.",
+        "organic": "Remove and destroy infected plants immediately; wash hands and tools with soap or 10% milk solution.",
+        "chemical": "No chemical cure exists for plant viruses.",
+        "prevention": "Plant TMV-resistant varieties, avoid tobacco handling before touching plants, and disinfect tools."
+    },
+    "Tomato healthy": {
+        "symptoms": "Deep green, healthy leaves with no spots, curling, webbing, or mold.",
+        "organic": "No treatment needed. Maintain steady watering and balanced compost feeding.",
+        "chemical": "None required.",
+        "prevention": "Inspect leaf undersides weekly and keep lower stems pruned off the soil."
+    },
+    "algal leaf in tea": {
+        "symptoms": "Velvety orange-brown to rust-red circular patches on mature tea leaves caused by parasitic algae.",
+        "organic": "Improve bush drainage and shade management; spray Bordeaux mixture (1%) or copper oxychloride.",
+        "chemical": "Apply copper hydroxide or copper oxychloride fungicide after pruning.",
+        "prevention": "Correct poor soil drainage, maintain balanced potash nutrition, and avoid overly dense shade."
+    },
+    "anthracnose in tea": {
+        "symptoms": "Water-soaked lesions along leaf margins that turn dark brown with tiny black fruiting bodies.",
+        "organic": "Pluck and destroy infected shoots; apply copper-based organic fungicide or Trichoderma.",
+        "chemical": "Spray carbendazim, mancozeb, or copper oxychloride during humid monsoon months.",
+        "prevention": "Maintain balanced fertilization, avoid bush stress, and ensure good field drainage."
+    },
+    "bird eye spot in tea": {
+        "symptoms": "Small circular spots with pale gray centers and dark brown borders resembling a bird's eye.",
+        "organic": "Remove severely affected leaves and apply copper oxychloride or neem-based biofungicide.",
+        "chemical": "Spray mancozeb or hexaconazole fungicide in nurseries and young tea fields.",
+        "prevention": "Provide proper nursery shade, avoid over-watering, and maintain balanced soil nutrients."
+    },
+    "brown blight in tea": {
+        "symptoms": "Large yellowish-brown to dark brown necrotic patches starting from leaf tips or edges.",
+        "organic": "Prune and burn infected twigs; apply Bordeaux mixture or Trichoderma biocontrol.",
+        "chemical": "Apply carbendazim, copper oxychloride, or propiconazole fungicide at early onset.",
+        "prevention": "Avoid sunscald by maintaining proper shade trees and balanced NPK fertilization."
+    },
+    "cabbage looper": {
+        "symptoms": "Large, irregular ragged holes chewed in leaves and dark green caterpillar droppings (frass).",
+        "organic": "Handpick caterpillars and spray Bacillus thuringiensis (Bt) or spinosad in the evening.",
+        "chemical": "Apply chlorantraniliprole or emamectin benzoate if infestation threatens crop yield.",
+        "prevention": "Cover young brassicas with floating row covers and encourage parasitic wasps."
+    },
+    "corn crop": {
+        "symptoms": "Identified as a general corn crop sample (no specific disease class flagged).",
+        "organic": "Scout lower leaves for blight or rust; maintain balanced compost and steady irrigation.",
+        "chemical": "None required unless a specific foliar disease or pest is confirmed.",
+        "prevention": "Practice crop rotation and keep field edges free of grassy weeds."
+    },
+    "ginger": {
+        "symptoms": "Identified as a ginger plant sample (no specific disease class flagged).",
+        "organic": "Ensure loose, well-drained soil; apply Trichoderma around rhizomes to prevent soft rot.",
+        "chemical": "None required unless rhizome rot or leaf spot symptoms appear.",
+        "prevention": "Use disease-free seed rhizomes, avoid waterlogging, and rotate crops every 3 years."
+    },
+    "healthy tea leaf": {
+        "symptoms": "Clean, bright green tea leaves with no algal patches, blight, or bird-eye spots.",
+        "organic": "No treatment needed. Continue regular plucking cycles and organic mulching.",
+        "chemical": "None required.",
+        "prevention": "Maintain proper shade canopy, good drainage, and balanced soil pH (4.5–5.5)."
+    },
+    "lemon canker": {
+        "symptoms": "Raised, corky brown scabby lesions surrounded by bright yellow halos on leaves, stems, and fruit.",
+        "organic": "Prune and destroy infected twigs in dry weather; spray copper-based bactericide and control leaf miners.",
+        "chemical": "Apply copper oxychloride or copper hydroxide sprays on new flush growth every 14 days.",
+        "prevention": "Control citrus leaf miners (whose tunnels spread bacteria) and sanitize pruning tools."
+    },
+    "onion": {
+        "symptoms": "Identified as an onion plant sample (no specific disease class flagged).",
+        "organic": "Inspect tubular leaves for purple blotch or thrips; apply neem oil if pests are spotted.",
+        "chemical": "None required unless fungal blight or heavy thrips damage is confirmed.",
+        "prevention": "Plant in well-drained raised beds, avoid overhead watering, and rotate alliums."
+    },
+    "potassium deficiency in plant": {
+        "symptoms": "Yellowing and brown scorching ('marginal burn') along the outer edges of older leaves while veins stay green.",
+        "organic": "Apply wood ash, kelp meal, banana peel compost, or sulfate of potash (organic-grade).",
+        "chemical": "Apply muriate of potash (MOP) or potassium nitrate foliar spray as per soil test.",
+        "prevention": "Test soil regularly, maintain proper soil pH, and avoid excessive nitrogen or sandy leaching."
+    },
+    "potato crop": {
+        "symptoms": "Identified as a general potato crop sample (no specific disease class flagged).",
+        "organic": "Check lower leaves for early/late blight; keep tubers well-hilled with soil.",
+        "chemical": "None required unless blight lesions or beetles are observed.",
+        "prevention": "Use certified seed tubers, rotate crops, and water consistently at the base."
+    },
+    "potato hollow heart": {
+        "symptoms": "Physiological disorder (not a disease): irregular hollow, star-shaped cavity inside the center of large tubers.",
+        "organic": "Maintain uniform soil moisture throughout tuber bulking; mulch heavily to prevent drought-then-flood cycles.",
+        "chemical": "No chemical treatment applies (this is an irrigation/growth-rate disorder).",
+        "prevention": "Space seed pieces closer together, avoid excess nitrogen, and keep watering steady."
+    },
+    "red leaf spot in tea": {
+        "symptoms": "Small reddish-brown to purple spots on leaves that enlarge and cause premature defoliation.",
+        "organic": "Remove severely affected foliage and spray copper oxychloride or Bordeaux mixture.",
+        "chemical": "Apply carbendazim or mancozeb fungicide during prolonged wet weather.",
+        "prevention": "Improve bush airflow through timely pruning and maintain balanced potash levels."
+    },
+    "tomato canker": {
+        "symptoms": "Wilting and browning along leaf margins ('firing'), dark stem streaks, and small raised 'bird's-eye' spots on fruit.",
+        "organic": "Remove and destroy infected plants immediately; sanitize stakes, cages, and hands.",
+        "chemical": "No curative chemical; preventive fixed copper sprays may slow spread to healthy neighbors.",
+        "prevention": "Use certified disease-free seeds, avoid working in wet plants, and rotate away from tomatoes for 3 years."
+    }
 }
